@@ -1,0 +1,88 @@
+{
+  "acc": 0.28,
+  "boxed_rate": 0.84,
+  "comparability_warnings": [],
+  "complete": true,
+  "generation_sessions": [
+    {
+      "chat_template_hash": "cd8e9439f0570856",
+      "git_dirty": true,
+      "git_sha": "2a2018ea544df47df40a392f69221a3c334ca452",
+      "gpu": "1x NVIDIA GeForce RTX 5080 Laptop GPU",
+      "grader_version": "1.2",
+      "gsm_primary": "last_number",
+      "host": "laptop",
+      "model": "outputs/ckpts/0.5b_sub2000_small_seed1",
+      "n_new_problems": 500,
+      "prompt_hash": "d2089f07200bdf1a",
+      "sampling": {
+        "max_tokens": 16384,
+        "n": 1,
+        "seed": null,
+        "stop": [
+          "Problem:"
+        ],
+        "temperature": 0.0,
+        "top_k": 0,
+        "top_p": 1.0
+      },
+      "slurm_job": "",
+      "thinking": false,
+      "time": "2026-12-04T00:52:06",
+      "user": "anon",
+      "versions": {
+        "math-verify": "0.9.0",
+        "sympy": "1.14.0",
+        "torch": "2.14.0",
+        "transformers": "5.20.2",
+        "trl": "1.19.0",
+        "vllm": "0.34.0"
+      }
+    }
+  ],
+  "graded_with": {
+    "git_dirty": true,
+    "git_sha": "2a2018ea544df47df40a392f69221a3c334ca452",
+    "gpu": "1x NVIDIA GeForce RTX 5080 Laptop GPU",
+    "grader_version": "1.2",
+    "gsm_primary": "last_number",
+    "host": "laptop",
+    "prompt_hash": "d2089f07200bdf1a",
+    "slurm_job": "",
+    "time": "2026-12-04T00:58:08",
+    "user": "anon",
+    "versions": {
+      "math-verify": "0.9.0",
+      "sympy": "1.14.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2",
+      "trl": "1.19.0",
+      "vllm": "0.34.0"
+    }
+  },
+  "max_tokens": 16384,
+  "mean_tokens": 3125.6,
+  "mean_tokens_correct": 318.1,
+  "median_tokens": 461.5,
+  "method_counts": {
+    "string": 5,
+    "symbolic": 135
+  },
+  "model": "outputs/ckpts/0.5b_sub2000_small_seed1",
+  "n": 500,
+  "name": "0.5b_sub2000_small_seed1",
+  "outcome_counts": {
+    "correct": 140,
+    "incorrect": 278,
+    "no_answer": 82
+  },
+  "reason_counts": {
+    "match": 140,
+    "mismatch": 278,
+    "no_box": 1,
+    "truncated": 81
+  },
+  "regrade_flipped": null,
+  "set": "math500",
+  "trunc_rate": 0.162
+}

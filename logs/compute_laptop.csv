@@ -1,0 +1,37 @@
+job,status,gpu,host,slurm_job,start,hours,notes
+train_0.5b_speedtest_long_seed99,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-03T17:40:47,0.026,Qwen/Qwen2.5-0.5B-Instruct n=2000
+train_0.5b_worstcase_long_seed99,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-03T17:42:50,0.016,Qwen/Qwen2.5-0.5B-Instruct n=16
+eval_speedtest_eval_limit100,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-03T17:43:58,0.086,"math500,gsm8k_test"
+train_0.5b_sub2000_long_seed0,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-03T17:49:59,0.434,Qwen/Qwen2.5-0.5B-Instruct n=2000
+train_0.5b_sub2000_short_seed0,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-03T18:53:33,0.149,Qwen/Qwen2.5-0.5B-Instruct n=2000
+eval_0.5b_sub2000_short_seed0,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-03T19:02:32,0.165,"math500,gsm8k_test"
+train_0.5b_sub2000_small_seed0,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-03T19:12:37,0.146,Qwen/Qwen2.5-0.5B-Instruct n=2000
+eval_0.5b_sub2000_small_seed0,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-03T19:21:25,0.18,"math500,gsm8k_test"
+train_0.5b_sub2000_mix_long_seed0,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-03T19:32:26,0.205,Qwen/Qwen2.5-0.5B-Instruct n=2000
+eval_0.5b_sub2000_mix_long_seed0,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-03T19:44:49,0.253,"math500,gsm8k_test"
+train_0.5b_sub2000_mix_large_seed0,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-03T20:00:13,0.147,Qwen/Qwen2.5-0.5B-Instruct n=2000
+eval_0.5b_sub2000_mix_large_seed0,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-03T20:09:07,0.175,"math500,gsm8k_test"
+eval_0.5b_sub2000_long_seed0,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-03T20:19:44,1.306,"math500,gsm8k_test"
+train_0.5b_sub2000_long_seed1,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-03T22:42:59,0.3,Qwen/Qwen2.5-0.5B-Instruct n=2000
+eval_0.5b_sub2000_long_seed1,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-03T23:01:01,1.551,"math500,gsm8k_test"
+train_0.5b_sub2000_short_seed1,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T00:34:12,0.088,Qwen/Qwen2.5-0.5B-Instruct n=2000
+eval_0.5b_sub2000_short_seed1,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T00:39:32,0.111,"math500,gsm8k_test"
+train_0.5b_sub2000_small_seed1,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T00:46:19,0.088,Qwen/Qwen2.5-0.5B-Instruct n=2000
+eval_0.5b_sub2000_small_seed1,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T00:51:39,0.154,"math500,gsm8k_test"
+train_0.5b_sub2000_mix_long_seed1,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T01:01:00,0.133,Qwen/Qwen2.5-0.5B-Instruct n=2000
+eval_0.5b_sub2000_mix_long_seed1,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T01:09:03,0.209,"math500,gsm8k_test"
+train_0.5b_sub2000_mix_large_seed1,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T01:21:43,0.088,Qwen/Qwen2.5-0.5B-Instruct n=2000
+eval_0.5b_sub2000_mix_large_seed1,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T01:27:02,0.144,"math500,gsm8k_test"
+train_0.5b_sub2000_long_seed2,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T01:35:49,0.298,Qwen/Qwen2.5-0.5B-Instruct n=2000
+eval_0.5b_sub2000_long_seed2,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T01:53:45,1.58,"math500,gsm8k_test"
+train_0.5b_sub2000_short_seed2,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T03:28:40,0.088,Qwen/Qwen2.5-0.5B-Instruct n=2000
+eval_0.5b_sub2000_short_seed2,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T03:33:59,0.13,"math500,gsm8k_test"
+train_0.5b_sub2000_small_seed2,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T03:41:55,0.087,Qwen/Qwen2.5-0.5B-Instruct n=2000
+eval_0.5b_sub2000_small_seed2,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T03:47:11,0.169,"math500,gsm8k_test"
+train_0.5b_sub2000_mix_long_seed2,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T03:57:28,0.133,Qwen/Qwen2.5-0.5B-Instruct n=2000
+eval_0.5b_sub2000_mix_long_seed2,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T04:05:30,0.186,"math500,gsm8k_test"
+train_0.5b_sub2000_mix_large_seed2,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T04:16:49,0.087,Qwen/Qwen2.5-0.5B-Instruct n=2000
+eval_0.5b_sub2000_mix_large_seed2,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T04:22:05,0.154,"math500,gsm8k_test"
+eval_0.5b_sub2000-cap30k_long_seed0,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T04:32:09,1.586,math500
+eval_0.5b_gkd-l1-b0.5-sub2000-lap_small_seed0,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T07:25:23,0.201,"math500,gsm8k_test"
+eval_0.5b_gkd-l1-b0.5-sub2000-lap_short_seed0,ok,1x NVIDIA GeForce RTX 5080 Laptop GPU,laptop,,2026-12-04T08:17:31,0.268,"math500,gsm8k_test"

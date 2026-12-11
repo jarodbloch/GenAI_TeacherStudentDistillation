@@ -1,0 +1,5 @@
+datasets>=4.0
+huggingface_hub>=0.34  # `hf` CLI (share.sh, RUNBOOK)
+pytest
+math-verify[antlr4_9_3]==0.9.0  # antlr 4.9.3 extra: compatible with omegaconf in the genai env
+pyyaml>=6

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite it as below."
+type: software
+title: "Teacher–Student Distillation for Math Reasoning"
+abstract: >-
+  A small-scale replication of the learnability gap (Li et al., 2025) with
+  open Qwen models: Qwen2.5-0.5B/1.5B-Instruct students trained on long-CoT,
+  short-CoT, large- and small-teacher traces, Mix Distillation, and a
+  comparison of SFT on teacher traces with on-policy distillation (GKD).
+  Course project for 10-423/623 Generative AI, Carnegie Mellon University,
+  Fall 2026.
+authors:
+  - given-names: Jarod
+    family-names: Bloch
+  - given-names: Mary
+    family-names: Zaher
+  - given-names: Jerry
+    family-names: Cheng
+repository-code: "https://github.com/jarodbloch/GenAI_TeacherStudentDistillation"
+license: MIT
+keywords:
+  - knowledge distillation
+  - on-policy distillation
+  - large language models
+  - math reasoning
+  - chain of thought
+  - Qwen

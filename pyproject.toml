@@ -1,0 +1,10 @@
+[project]
+name = "math-distill"
+version = "0.1.0"
+description = "Teacher-student distillation for mathematical reasoning (10-423 course project)"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+# Lets `pytest` import the `src` package from any working directory.
+pythonpath = ["."]
+testpaths = ["tests"]

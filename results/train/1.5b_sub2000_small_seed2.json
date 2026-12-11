@@ -1,0 +1,40 @@
+{
+  "checkpoint": "outputs/ckpts/1.5b_sub2000_small_seed2",
+  "condition": "small",
+  "data": "outputs/sft_sub2000/small.jsonl",
+  "gpu": "1x NVIDIA L40S",
+  "hours_last_session": 0.203,
+  "hparams": {
+    "epochs": 2,
+    "full_finetune": true,
+    "grad_accum": 16,
+    "gradient_checkpointing": true,
+    "learning_rate": 1e-05,
+    "lora": {
+      "alpha": 128,
+      "dropout": 0.05,
+      "r": 64,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ]
+    },
+    "lr_scheduler": "cosine",
+    "per_device_batch_size": 1,
+    "sft_prompt_bare": true,
+    "use_liger": true,
+    "warmup_ratio": 0.0
+  },
+  "n_examples": 2000,
+  "resumed_from": null,
+  "run": "1.5b_sub2000_small_seed2",
+  "seed": 2,
+  "steps": 250,
+  "student": "Qwen/Qwen2.5-1.5B-Instruct",
+  "train_loss": 0.15337533783912657
+}

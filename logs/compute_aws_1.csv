@@ -1,0 +1,26 @@
+job,status,gpu,host,slurm_job,start,hours,notes
+gen_long_shard0of1,ok,1x NVIDIA L40S,aws-instance,,2026-12-02T01:48:54,19.092,Qwen/Qwen3-8B
+gen_short_shard0of1,ok,1x NVIDIA L40S,aws-instance,,2026-12-02T20:54:35,4.416,Qwen/Qwen3-8B
+gen_small_shard0of1,ok,1x NVIDIA L40S,aws-instance,,2026-12-03T01:19:42,1.637,Qwen/Qwen3-1.7B
+train_0.5b_long_seed0,ok,1x NVIDIA L40S,aws-instance,,2026-12-03T03:02:06,0.619,Qwen/Qwen2.5-0.5B-Instruct n=5517
+train_0.5b_short_seed0,ok,1x NVIDIA L40S,aws-instance,,2026-12-03T03:39:23,0.456,Qwen/Qwen2.5-0.5B-Instruct n=5517
+train_0.5b_gkd-l0.5-b0.5_long_seed0,failed:RuntimeError,1x NVIDIA L40S,aws-instance,,2026-12-03T04:06:52,0.171,"$DISTILL_ROOT/distill_out/ckpts/0.5b_long_seed0 <- Qwen/Qwen3-8B (thinking=True, 8bit=False, l=0.5, b=0.5, n=5517)"
+eval_0.5b_long_seed0,ok,1x NVIDIA L4,aws-instance,,2026-12-03T05:30:22,1.234,"math500,gsm8k_test,amc23,aime22_24,olympiadbench,aime25,aime26"
+eval_0.5b_long_seed0,ok,1x NVIDIA L4,aws-instance,,2026-12-03T06:44:28,5.805,"gsm_symbolic_main,gsm_symbolic_p1,gsm_symbolic_p2"
+eval_0.5b_short_seed0,ok,1x NVIDIA L4,aws-instance,,2026-12-03T12:32:50,0.395,"math500,gsm8k_test,amc23,aime22_24,olympiadbench,aime25,aime26"
+eval_0.5b_short_seed0,ok,1x NVIDIA L4,aws-instance,,2026-12-03T12:56:34,0.478,"gsm_symbolic_main,gsm_symbolic_p1,gsm_symbolic_p2"
+train_0.5b_gkd-l0.5-b0.5_long_seed0,failed:OutOfMemoryError,1x NVIDIA L4,aws-instance,,2026-12-03T13:27:01,0.161,"$DISTILL_ROOT/distill_out/ckpts/0.5b_long_seed0 <- Qwen/Qwen3-8B (thinking=True, 8bit=True, l=0.5, b=0.5, n=5517)"
+train_0.5b_gkd-l0.5-b0.5_long_seed0,failed:KeyboardInterrupt,1x NVIDIA RTX PRO 4500 Blackwell Server Edition,aws-instance,,2026-12-03T22:56:37,0.152,"$DISTILL_ROOT/distill_out/ckpts/0.5b_long_seed0 <- Qwen/Qwen3-8B (thinking=True, 8bit=True, l=0.5, b=0.5, n=5517)"
+train_0.5b_gkd-l0.5-b0.5_long_seed0,failed:KeyboardInterrupt,1x NVIDIA RTX PRO 4500 Blackwell Server Edition,aws-instance,,2026-12-03T23:06:21,0.178,"$DISTILL_ROOT/distill_out/ckpts/0.5b_long_seed0 <- Qwen/Qwen3-8B (thinking=True, 8bit=True, l=0.5, b=0.5, n=5517)"
+train_0.5b_gkd-l0.5-b0.5_long_seed0,failed:KeyboardInterrupt,1x NVIDIA RTX PRO 4500 Blackwell Server Edition,aws-instance,,2026-12-03T23:18:24,0.103,"$DISTILL_ROOT/distill_out/ckpts/0.5b_long_seed0 <- Qwen/Qwen3-8B (thinking=True, 8bit=True, l=0.5, b=0.5, n=5517)"
+train_0.5b_gkd-l0.5-b0.5_long_seed0,failed:KeyboardInterrupt,1x NVIDIA RTX PRO 4500 Blackwell Server Edition,aws-instance,,2026-12-03T23:27:02,0.112,"$DISTILL_ROOT/distill_out/ckpts/0.5b_long_seed0 <- Qwen/Qwen3-8B (thinking=True, 8bit=True, l=0.5, b=0.5, n=5517)"
+train_0.5b_gkd-l0.5-b0.5_long_seed0,failed:ValueError,1x NVIDIA RTX PRO 4500 Blackwell Server Edition,aws-instance,,2026-12-03T23:34:39,2.791,"$DISTILL_ROOT/distill_out/ckpts/0.5b_long_seed0 <- Qwen/Qwen3-8B (thinking=True, 8bit=True, l=0.5, b=0.5, n=5517)"
+eval_0.5b_gkd-l0.5-b0.5_long_seed0,ok,1x NVIDIA RTX PRO 4500 Blackwell Server Edition,aws-instance,,2026-12-04T03:43:53,0.554,"math500,gsm8k_test,amc23,aime22_24,olympiadbench,aime25,aime26"
+eval_0.5b_gkd-l0.5-b0.5_long_seed0,ok,1x NVIDIA RTX PRO 4500 Blackwell Server Edition,aws-instance,,2026-12-04T04:17:12,2.483,"gsm_symbolic_main,gsm_symbolic_p1,gsm_symbolic_p2"
+eval_0.5b_gkd-l0.5-b0.5_long_seed0,ok,1x NVIDIA RTX PRO 4500 Blackwell Server Edition,aws-instance,,2026-12-04T06:55:02,0.002,"math500,gsm8k_test,amc23,aime22_24,olympiadbench,aime25,aime26"
+eval_0.5b_gkd-l0.5-b0.5_long_seed0,ok,1x NVIDIA RTX PRO 4500 Blackwell Server Edition,aws-instance,,2026-12-04T06:55:13,0.001,"gsm_symbolic_main,gsm_symbolic_p1,gsm_symbolic_p2"
+eval_0.5b_gkd-l0.5-b0.5_long_seed0,ok,1x NVIDIA RTX PRO 4500 Blackwell Server Edition,aws-instance,,2026-12-04T08:07:00,0.001,"math500,gsm8k_test,amc23,aime22_24,olympiadbench,aime25,aime26"
+eval_0.5b_gkd-l0.5-b0.5_long_seed0,ok,1x NVIDIA RTX PRO 4500 Blackwell Server Edition,aws-instance,,2026-12-04T08:07:02,0.001,"gsm_symbolic_main,gsm_symbolic_p1,gsm_symbolic_p2"
+train_0.5b_gkd-l0.5-b0.5_short_seed0,ok,1x NVIDIA RTX PRO 4500 Blackwell Server Edition,aws-instance,,2026-12-04T08:07:30,2.124,"$DISTILL_ROOT/distill_out/ckpts/0.5b_short_seed0 <- Qwen/Qwen3-8B (thinking=False, 8bit=True, l=0.5, b=0.5, n=5517)"
+eval_0.5b_gkd-l0.5-b0.5_short_seed0,ok,1x NVIDIA RTX PRO 4500 Blackwell Server Edition,aws-instance,,2026-12-04T10:15:01,0.195,"math500,gsm8k_test,amc23,aime22_24,olympiadbench,aime25,aime26"
+eval_0.5b_gkd-l0.5-b0.5_short_seed0,ok,1x NVIDIA RTX PRO 4500 Blackwell Server Edition,aws-instance,,2026-12-04T10:26:47,0.253,"gsm_symbolic_main,gsm_symbolic_p1,gsm_symbolic_p2"

@@ -1,0 +1,138 @@
+{
+  "by_source": {
+    "long": {
+      "gsm8k_train": 6319,
+      "math_train": 5802
+    },
+    "mix_large": {
+      "gsm8k_train": 6319,
+      "math_train": 5802
+    },
+    "mix_long": {
+      "gsm8k_train": 6319,
+      "math_train": 5802
+    },
+    "short": {
+      "gsm8k_train": 6319,
+      "math_train": 5802
+    },
+    "small": {
+      "gsm8k_train": 6319,
+      "math_train": 5802
+    }
+  },
+  "conditions": {
+    "long": {
+      "correct": 27115,
+      "final_examples": 12121,
+      "max_tokens": 16337,
+      "mean_tokens": 2858.7,
+      "median_tokens": 2101,
+      "problems_attempted": 14449,
+      "problems_with_usable_trace": 13823,
+      "samples": 28898,
+      "teacher_sample_acc": 0.9383,
+      "too_long": 6,
+      "trunc_rate": 0.0192,
+      "truncated": 554,
+      "unclosed_think": 0
+    },
+    "short": {
+      "correct": 50040,
+      "final_examples": 12121,
+      "max_tokens": 10695,
+      "mean_tokens": 492.7,
+      "median_tokens": 372,
+      "problems_attempted": 14449,
+      "problems_with_usable_trace": 13452,
+      "samples": 57796,
+      "teacher_sample_acc": 0.8658,
+      "too_long": 0,
+      "trunc_rate": 0.007,
+      "truncated": 406,
+      "unclosed_think": 0
+    },
+    "small": {
+      "correct": 44008,
+      "final_examples": 12121,
+      "max_tokens": 6599,
+      "mean_tokens": 474.1,
+      "median_tokens": 363,
+      "problems_attempted": 14449,
+      "problems_with_usable_trace": 12513,
+      "samples": 57796,
+      "teacher_sample_acc": 0.7614,
+      "too_long": 0,
+      "trunc_rate": 0.0035,
+      "truncated": 203,
+      "unclosed_think": 0
+    }
+  },
+  "filtered_with": {
+    "stored_grader_versions": {
+      "1.2": 144490
+    }
+  },
+  "intersection_problems": 12121,
+  "mix": {
+    "mix_large": {
+      "counts": {
+        "short": 2424,
+        "small": 9697
+      },
+      "final_examples": 12121,
+      "mean_tokens": 476.6,
+      "median_tokens": 365,
+      "ratio": {
+        "short": 1,
+        "small": 4
+      }
+    },
+    "mix_long": {
+      "counts": {
+        "long": 2424,
+        "short": 9697
+      },
+      "final_examples": 12121,
+      "mean_tokens": 965.5,
+      "median_tokens": 432,
+      "ratio": {
+        "long": 1,
+        "short": 4
+      }
+    }
+  },
+  "regrade_check": {
+    "long": {
+      "applied": false,
+      "flips_usable": 0,
+      "rows": 28898,
+      "stale_grader_version": 0,
+      "to_correct": 0,
+      "to_incorrect": 0
+    },
+    "short": {
+      "applied": false,
+      "flips_usable": 0,
+      "rows": 57796,
+      "stale_grader_version": 0,
+      "to_correct": 0,
+      "to_incorrect": 0
+    },
+    "small": {
+      "applied": false,
+      "flips_usable": 0,
+      "rows": 57796,
+      "stale_grader_version": 0,
+      "to_correct": 0,
+      "to_incorrect": 0
+    }
+  },
+  "sha256": {
+    "long": "1aa4d4f9758ebdad05d7b91c518f515178dba6787dc5e5c3c1a88dcc87f2db0f",
+    "mix_large": "3a1449b4421055256caaa0e75e2278ec9e97450714088a4c2dab2ac304c59bcb",
+    "mix_long": "10b55023494a774708223af8942616daf944e2b4588d04da0bd17cb5715a7e04",
+    "short": "cd5151c8eac1aba4cdd818e15af14e7dd4246f1b4adc850dcced365125e91159",
+    "small": "433094af83f52ce1370989c5b5cda78b58f75d5f9614f2ecc7bdfb577bb0866f"
+  }
+}

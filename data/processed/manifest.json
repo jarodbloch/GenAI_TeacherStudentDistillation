@@ -1,0 +1,97 @@
+{
+  "config": {
+    "seed": 0,
+    "val_gsm8k": 250,
+    "val_math": 250
+  },
+  "files": {
+    "aime22_24": {
+      "rows": 90,
+      "sha256": "bc07a96b92d8fbab6d64086d1b960a13677089a6cc2ee944ff7347172d1aba3a"
+    },
+    "aime25": {
+      "rows": 30,
+      "sha256": "d6c683308fd42c1219ae0095ae76da0f93ba7f0c5f62a73e6e6979dc3aaf44d1"
+    },
+    "aime26": {
+      "rows": 30,
+      "sha256": "8e052e8001de6670d864bdef225beffa216b6d4a0a9b2f1c1ac6d32b44f65346"
+    },
+    "amc23": {
+      "rows": 40,
+      "sha256": "50eee068f942a92e11ef80e9f7d29b0cba35af8bdd01342cd79b44805d6877d5"
+    },
+    "gsm8k_test": {
+      "rows": 1319,
+      "sha256": "380db196306947593011e1950549afeca1e2b2f55efdce458b8f8802c493214a"
+    },
+    "gsm8k_train": {
+      "rows": 7223,
+      "sha256": "50b977dc61790760512c7bc91d9b98bf2c829ca4e1c49f78ee5f9e4f8df93c11"
+    },
+    "gsm8k_val": {
+      "rows": 250,
+      "sha256": "c01553630801bd36afc6ce0588413a964c4e5c45c63616ec5be289152dd42e47"
+    },
+    "gsm_symbolic_main": {
+      "rows": 5000,
+      "sha256": "2767e939f226a552f172ef2f3088d45cb6a0c78b4fd37a72f19dbfa003bfa079"
+    },
+    "gsm_symbolic_p1": {
+      "rows": 5000,
+      "sha256": "3372394ef162213d23dc6a46ef412e63c07aaeb296042ef0aba8c5307b5181dd"
+    },
+    "gsm_symbolic_p2": {
+      "rows": 2500,
+      "sha256": "e6bbc6a54361ec7bad614cd1e457c763f8b99f678f5fb51517790463966e5df6"
+    },
+    "math500": {
+      "rows": 500,
+      "sha256": "e01598493fa522bb679d170c50847e0a3eab70f6ee59e66243f3e34dc7ffcdf0"
+    },
+    "math_test": {
+      "rows": 5000,
+      "sha256": "7e40fa17d03da495f606a9d7ed90d00c0deabc70ab547278f2c0f05c874c86eb"
+    },
+    "math_train": {
+      "rows": 7226,
+      "sha256": "234caf1b6844fc68bff0d512976f5b1589909f3d0fee15d5a8fa1a27857011c6"
+    },
+    "math_val": {
+      "rows": 250,
+      "sha256": "12d85639d551d6b8f836cc66d33eb75ec3b1f33e398d5c27270d8f60214c56a1"
+    },
+    "olympiadbench": {
+      "rows": 674,
+      "sha256": "d760c78ed43e3257804e283b7dbf0aedae262eaecc30eb6785f789dea7e44198"
+    }
+  },
+  "train_dropped": {
+    "math:duplicate": 1,
+    "math:empty_answer": 2,
+    "math:eval_near_match": 20,
+    "math:eval_overlap": 1
+  },
+  "train_eval_near_matches": {
+    "math_train/algebra/1414": "math_test/algebra/1038",
+    "math_train/algebra/1598": "math_test/algebra/311",
+    "math_train/algebra/467": "math_test/algebra/455",
+    "math_train/algebra/709": "math_test/algebra/712",
+    "math_train/algebra/750": "math_test/intermediate_algebra/883",
+    "math_train/algebra/818": "math_test/algebra/445",
+    "math_train/counting_and_probability/676": "math_test/counting_and_probability/30",
+    "math_train/geometry/169": "math_test/geometry/426",
+    "math_train/geometry/485": "math_test/geometry/260",
+    "math_train/intermediate_algebra/1102": "olympiadbench/2791",
+    "math_train/intermediate_algebra/1281": "math_test/intermediate_algebra/790",
+    "math_train/intermediate_algebra/446": "math_test/intermediate_algebra/762",
+    "math_train/intermediate_algebra/58": "olympiadbench/2890",
+    "math_train/intermediate_algebra/696": "math_test/intermediate_algebra/1",
+    "math_train/intermediate_algebra/896": "math500/intermediate_algebra/279",
+    "math_train/number_theory/248": "math_test/number_theory/221",
+    "math_train/prealgebra/93": "math500/counting_and_probability/761",
+    "math_train/precalculus/355": "math_test/precalculus/174",
+    "math_train/precalculus/454": "math_test/precalculus/411",
+    "math_train/precalculus/699": "math500/precalculus/819"
+  }
+}

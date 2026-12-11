@@ -1,0 +1,143 @@
+{
+  "acc": 0.3078,
+  "acc_boxed": 0.3101,
+  "acc_last_number": 0.3078,
+  "boxed_rate": 0.3412,
+  "comparability_warnings": [],
+  "complete": true,
+  "generation_sessions": [
+    {
+      "chat_template_hash": "cd8e9439f0570856",
+      "git_dirty": false,
+      "git_sha": "89690cec751cf66ce6d428430f32b7bdffe4d140",
+      "gpu": "1x NVIDIA GH200 120GB",
+      "grader_version": "1.2",
+      "gsm_primary": "last_number",
+      "host": "delta-node",
+      "model": "$DISTILL_ROOT/distill_out_full/ckpts/1.5b_sub2000_long_seed0",
+      "n_new_problems": 1319,
+      "prompt_hash": "d2089f07200bdf1a",
+      "sampling": {
+        "max_tokens": 16384,
+        "n": 1,
+        "seed": null,
+        "stop": [
+          "Q:"
+        ],
+        "temperature": 0.0,
+        "top_k": 0,
+        "top_p": 1.0
+      },
+      "slurm_job": "3721450",
+      "thinking": false,
+      "time": "2026-12-03T23:35:39",
+      "user": "anon",
+      "versions": {
+        "math-verify": "0.9.0",
+        "sympy": "1.14.0",
+        "torch": "2.14.0",
+        "transformers": "5.22.2",
+        "trl": "1.18.2",
+        "vllm": "0.34.0"
+      }
+    },
+    {
+      "chat_template_hash": "cd8e9439f0570856",
+      "git_dirty": false,
+      "git_sha": "89690cec751cf66ce6d428430f32b7bdffe4d140",
+      "gpu": "1x NVIDIA GH200 120GB",
+      "grader_version": "1.2",
+      "gsm_primary": "last_number",
+      "host": "delta-node",
+      "model": "$DISTILL_ROOT/distill_out_full/ckpts/1.5b_sub2000_long_seed0",
+      "n_new_problems": 1319,
+      "prompt_hash": "d2089f07200bdf1a",
+      "sampling": {
+        "max_tokens": 16384,
+        "n": 1,
+        "seed": null,
+        "stop": [
+          "Q:"
+        ],
+        "temperature": 0.0,
+        "top_k": 0,
+        "top_p": 1.0
+      },
+      "slurm_job": "3722638",
+      "thinking": false,
+      "time": "2026-12-04T01:06:58",
+      "user": "anon",
+      "versions": {
+        "math-verify": "0.9.0",
+        "sympy": "1.14.0",
+        "torch": "2.14.0",
+        "transformers": "5.22.2",
+        "trl": "1.18.2",
+        "vllm": "0.34.0"
+      }
+    }
+  ],
+  "graded_with": {
+    "git_dirty": false,
+    "git_sha": "89690cec751cf66ce6d428430f32b7bdffe4d140",
+    "gpu": "1x NVIDIA GH200 120GB",
+    "grader_version": "1.2",
+    "gsm_primary": "last_number",
+    "host": "delta-node",
+    "prompt_hash": "d2089f07200bdf1a",
+    "slurm_job": "3722638",
+    "time": "2026-12-04T01:43:51",
+    "user": "anon",
+    "versions": {
+      "math-verify": "0.9.0",
+      "sympy": "1.14.0",
+      "torch": "2.14.0",
+      "transformers": "5.22.2",
+      "trl": "1.18.2",
+      "vllm": "0.34.0"
+    }
+  },
+  "matched_to_symbolic": {
+    "gsm_symbolic_main": {
+      "acc": 0.3,
+      "acc_boxed": 0.3,
+      "acc_last_number": 0.3,
+      "n": 100
+    },
+    "gsm_symbolic_p1": {
+      "acc": 0.3,
+      "acc_boxed": 0.3,
+      "acc_last_number": 0.3,
+      "n": 100
+    },
+    "gsm_symbolic_p2": {
+      "acc": 0.26,
+      "acc_boxed": 0.26,
+      "acc_last_number": 0.26,
+      "n": 50
+    }
+  },
+  "max_tokens": 16384,
+  "mean_tokens": 11308.0,
+  "mean_tokens_correct": 1465.6,
+  "median_tokens": 16384,
+  "method_counts": {
+    "numeric": 406
+  },
+  "model": "$DISTILL_ROOT/distill_out_full/ckpts/1.5b_sub2000_long_seed0",
+  "n": 1319,
+  "name": "1.5b_sub2000_long_seed0",
+  "outcome_counts": {
+    "correct": 406,
+    "incorrect": 44,
+    "no_answer": 869
+  },
+  "reason_counts": {
+    "match": 406,
+    "mismatch": 44,
+    "truncated": 869
+  },
+  "regrade_flipped": null,
+  "set": "gsm8k_test",
+  "trunc_rate": 0.6588
+}

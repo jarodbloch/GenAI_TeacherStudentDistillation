@@ -1,0 +1,87 @@
+{
+  "acc": 0.275,
+  "boxed_rate": 0.9,
+  "comparability_warnings": [],
+  "complete": true,
+  "generation_sessions": [
+    {
+      "chat_template_hash": "cd8e9439f0570856",
+      "git_dirty": false,
+      "git_sha": "0f8d6972eee4a1ad4e0ae1259ab2cb82111539d0",
+      "gpu": "1x NVIDIA GH200 120GB",
+      "grader_version": "1.2",
+      "gsm_primary": "last_number",
+      "host": "delta-node",
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "n_new_problems": 40,
+      "prompt_hash": "d2089f07200bdf1a",
+      "sampling": {
+        "max_tokens": 16384,
+        "n": 1,
+        "seed": null,
+        "stop": [
+          "Problem:"
+        ],
+        "temperature": 0.0,
+        "top_k": 0,
+        "top_p": 1.0
+      },
+      "slurm_job": "3702960",
+      "thinking": false,
+      "time": "2026-12-03T11:01:24",
+      "user": "anon",
+      "versions": {
+        "math-verify": "0.9.0",
+        "sympy": "1.14.0",
+        "torch": "2.14.0",
+        "transformers": "5.22.2",
+        "trl": "1.18.2",
+        "vllm": "0.34.0"
+      }
+    }
+  ],
+  "graded_with": {
+    "git_dirty": false,
+    "git_sha": "0f8d6972eee4a1ad4e0ae1259ab2cb82111539d0",
+    "gpu": "1x NVIDIA GH200 120GB",
+    "grader_version": "1.2",
+    "gsm_primary": "last_number",
+    "host": "delta-node",
+    "prompt_hash": "d2089f07200bdf1a",
+    "slurm_job": "3702960",
+    "time": "2026-12-03T11:02:01",
+    "user": "anon",
+    "versions": {
+      "math-verify": "0.9.0",
+      "sympy": "1.14.0",
+      "torch": "2.14.0",
+      "transformers": "5.22.2",
+      "trl": "1.18.2",
+      "vllm": "0.34.0"
+    }
+  },
+  "max_tokens": 16384,
+  "mean_tokens": 1500.4,
+  "mean_tokens_correct": 661.1,
+  "median_tokens": 690.5,
+  "method_counts": {
+    "symbolic": 11
+  },
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "n": 40,
+  "name": "1.5b_zeroshot",
+  "outcome_counts": {
+    "correct": 11,
+    "incorrect": 25,
+    "no_answer": 4
+  },
+  "reason_counts": {
+    "match": 11,
+    "mismatch": 25,
+    "no_box": 2,
+    "truncated": 2
+  },
+  "regrade_flipped": null,
+  "set": "amc23",
+  "trunc_rate": 0.05
+}

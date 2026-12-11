@@ -1,0 +1,86 @@
+{
+  "acc": 0.0475,
+  "boxed_rate": 0.4169,
+  "comparability_warnings": [],
+  "complete": true,
+  "generation_sessions": [
+    {
+      "chat_template_hash": "cd8e9439f0570856",
+      "git_dirty": true,
+      "git_sha": "5230f09967c029bdab845103ad401ddd3884d560",
+      "gpu": "1x NVIDIA RTX PRO 4500 Blackwell Server Edition",
+      "grader_version": "1.2",
+      "gsm_primary": "last_number",
+      "host": "aws-instance",
+      "model": "$DISTILL_ROOT/distill_out/ckpts/0.5b_gkd-l0.5-b0.5_short_seed0",
+      "n_new_problems": 674,
+      "prompt_hash": "d2089f07200bdf1a",
+      "sampling": {
+        "max_tokens": 8192,
+        "n": 1,
+        "seed": null,
+        "stop": [
+          "Problem:"
+        ],
+        "temperature": 0.0,
+        "top_k": 0,
+        "top_p": 1.0
+      },
+      "slurm_job": "",
+      "thinking": false,
+      "time": "2026-12-04T10:20:18",
+      "user": "anon",
+      "versions": {
+        "math-verify": "0.9.0",
+        "sympy": "1.14.0",
+        "torch": "2.14.0",
+        "transformers": "5.22.2",
+        "trl": "1.19.0",
+        "vllm": "0.34.0"
+      }
+    }
+  ],
+  "graded_with": {
+    "git_dirty": true,
+    "git_sha": "5230f09967c029bdab845103ad401ddd3884d560",
+    "gpu": "1x NVIDIA RTX PRO 4500 Blackwell Server Edition",
+    "grader_version": "1.2",
+    "gsm_primary": "last_number",
+    "host": "aws-instance",
+    "prompt_hash": "d2089f07200bdf1a",
+    "slurm_job": "",
+    "time": "2026-12-04T10:25:40",
+    "user": "anon",
+    "versions": {
+      "math-verify": "0.9.0",
+      "sympy": "1.14.0",
+      "torch": "2.14.0",
+      "transformers": "5.22.2",
+      "trl": "1.19.0",
+      "vllm": "0.34.0"
+    }
+  },
+  "max_tokens": 8192,
+  "mean_tokens": 5317.2,
+  "mean_tokens_correct": 655.3,
+  "median_tokens": 8192.0,
+  "method_counts": {
+    "symbolic": 32
+  },
+  "model": "$DISTILL_ROOT/distill_out/ckpts/0.5b_gkd-l0.5-b0.5_short_seed0",
+  "n": 674,
+  "name": "0.5b_gkd-l0.5-b0.5_short_seed0",
+  "outcome_counts": {
+    "correct": 32,
+    "incorrect": 233,
+    "no_answer": 409
+  },
+  "reason_counts": {
+    "match": 32,
+    "mismatch": 233,
+    "truncated": 409
+  },
+  "regrade_flipped": null,
+  "set": "olympiadbench",
+  "trunc_rate": 0.6068
+}

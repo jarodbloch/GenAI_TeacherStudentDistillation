@@ -1,0 +1,79 @@
+# = configs/full.yaml + sft.use_liger (local RTX 5080 16 GB runs). Keep everything else identical.
+# FULL baseline (final report): extends the midway baseline (configs/baseline.yaml) with
+#   - GSM8K train added to MATH train
+#   - 16k token cap (teacher generation, SFT max length, eval), matching Li et al.
+#   - Mix Distillation datasets (Li et al.: 1:4 ratios)
+#   - 3 seeds (slurm/run_my_seed.sh 0/1/2)
+# Select it with `export DISTILL_CONFIG=configs/full.yaml` in slurm/env.sh, and use a NEW
+# $DISTILL_OUT: the midway 8k traces are not reused (they were cut at 8k).
+
+output_root: null           # set $DISTILL_OUT (e.g. /work/hdd/<acct>/<user>/distill_out)
+
+train_set: [math_train, gsm8k_train]   # 7,226 + 7,223 problems after cleaning
+max_tokens: 16384           # generation cap (teachers and eval)
+
+teachers:
+  long:
+    model: Qwen/Qwen3-8B
+    thinking: true
+    k: 2
+    # Qwen3 model card: thinking mode T=0.6, top_p=0.95, top_k=20 (avoid greedy: loops)
+    temperature: 0.6
+    top_p: 0.95
+    top_k: 20
+  short:                    # == "large"
+    model: Qwen/Qwen3-8B
+    thinking: false
+    k: 4
+    # Qwen3 model card: non-thinking T=0.7, top_p=0.8, top_k=20
+    temperature: 0.7
+    top_p: 0.8
+    top_k: 20
+  small:
+    model: Qwen/Qwen3-1.7B
+    thinking: false
+    k: 4
+    temperature: 0.7
+    top_p: 0.8
+    top_k: 20
+
+filter:
+  select_seed: 0            # FIXED for everyone: all teammates train on identical data
+  max_seq_len: 16384        # prompt+completion (student tokens); longer traces are DROPPED
+
+# Mix Distillation (Li et al. 2025): {a: ra, b: rb} = take a's trace for ra/(ra+rb) of the
+# shared problems, b's for the rest. Large == short data.
+mix:
+  mix_long:  {long: 1, short: 4}
+  mix_large: {short: 1, small: 4}
+
+students:
+  0.5b: Qwen/Qwen2.5-0.5B-Instruct
+  1.5b: Qwen/Qwen2.5-1.5B-Instruct
+
+sft:
+  # Li et al. (LLaMA-Factory): full FT, lr 1e-5, 2 epochs, cosine, bf16, cutoff 16384,
+  # per-device batch 2 x GA 1 x (their #GPUs). We use effective batch 16.
+  full_finetune: true       # matches Li et al.; set false for LoRA (then lr ~1e-4)
+  learning_rate: 1.0e-5
+  epochs: 2
+  lr_scheduler: cosine
+  warmup_ratio: 0.0
+  per_device_batch_size: 1  # raise to 2 on 80GB+ GPUs (16k seqs x 152k vocab logits are big)
+  grad_accum: 16
+  gradient_checkpointing: true
+  use_liger: true           # local small-GPU runs: fused linear+CE (no 16k x 152k logits)
+  sft_prompt_bare: true     # Li et al. train on the bare problem (eval uses MATH_PROMPT)
+  lora: {r: 64, alpha: 128, dropout: 0.05,
+         target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]}
+
+eval:
+  # Main: MATH-500 + GSM8K. Robustness: GSM-Symbolic (vs the matched GSM8K questions).
+  # Hard: AMC23, AIME22-24, OlympiadBench. Post-cutoff for the students: AIME25, AIME26.
+  sets: [math500, gsm8k_test, gsm_symbolic_main, gsm_symbolic_p1, gsm_symbolic_p2,
+         amc23, aime22_24, olympiadbench, aime25, aime26]
+  max_tokens: 16384
+  # Harness check: Li et al.'s released checkpoints (expect ours slightly lower)
+  reference_models:
+    - UWNSL/Qwen2.5-0.5B-Instruct_Short_CoT
+    - UWNSL/Qwen2.5-0.5B-Instruct_Long_CoT

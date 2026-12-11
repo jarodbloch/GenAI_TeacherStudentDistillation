@@ -1,0 +1,15 @@
+{
+  "acc": 0.6937,
+  "boxed_acc": 0.5353,
+  "gpu": "1x NVIDIA GH200 120GB",
+  "max_tokens": 8192,
+  "mean_tokens": 339.5,
+  "method_counts": {
+    "last_number": 1319
+  },
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "n": 1319,
+  "name": "1.5b_zeroshot",
+  "set": "gsm8k_test",
+  "trunc_rate": 0.0061
+}

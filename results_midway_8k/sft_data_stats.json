@@ -1,0 +1,55 @@
+{
+  "conditions": {
+    "long": {
+      "correct": 11919,
+      "final_examples": 5515,
+      "max_tokens": 8189,
+      "mean_tokens": 3217.9,
+      "median_tokens": 2695,
+      "problems_attempted": 7226,
+      "problems_with_usable_trace": 6138,
+      "samples": 14452,
+      "teacher_sample_acc": 0.8247,
+      "too_long": 64,
+      "trunc_rate": 0.1634,
+      "truncated": 2361,
+      "unclosed_think": 0
+    },
+    "short": {
+      "correct": 24136,
+      "final_examples": 5515,
+      "max_tokens": 5215,
+      "mean_tokens": 612.1,
+      "median_tokens": 490,
+      "problems_attempted": 7226,
+      "problems_with_usable_trace": 6619,
+      "samples": 28904,
+      "teacher_sample_acc": 0.835,
+      "too_long": 0,
+      "trunc_rate": 0.0148,
+      "truncated": 428,
+      "unclosed_think": 0
+    },
+    "small": {
+      "correct": 20270,
+      "final_examples": 5515,
+      "max_tokens": 7067,
+      "mean_tokens": 588.1,
+      "median_tokens": 461,
+      "problems_attempted": 7226,
+      "problems_with_usable_trace": 5946,
+      "samples": 28904,
+      "teacher_sample_acc": 0.7013,
+      "too_long": 0,
+      "trunc_rate": 0.0079,
+      "truncated": 227,
+      "unclosed_think": 0
+    }
+  },
+  "intersection_problems": 5515,
+  "sha256": {
+    "long": "1722d05af7ec2632abb7a003efc603d3dde547044c16963ca8814f278e6218e1",
+    "short": "cb025965dd54076fb7b59f76842460b1dfe75689bec585459a43f5ded1e244d3",
+    "small": "a23d0b51311861aacd66b5a1b4d47c991b35fdd68b43db1414913149f8274f83"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "checkpoint": "$DISTILL_ROOT/distill_out/ckpts/1.5b_long_seed1",
+  "condition": "long",
+  "data": "$DISTILL_ROOT/distill_out/sft/long.jsonl",
+  "gpu": "1x NVIDIA GH200 120GB",
+  "hours": 0.846,
+  "hparams": {
+    "epochs": 2,
+    "full_finetune": true,
+    "grad_accum": 16,
+    "gradient_checkpointing": true,
+    "learning_rate": 1e-05,
+    "lora": {
+      "alpha": 128,
+      "dropout": 0.05,
+      "r": 64,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ]
+    },
+    "lr_scheduler": "cosine",
+    "per_device_batch_size": 1,
+    "sft_prompt_bare": true,
+    "warmup_ratio": 0.0
+  },
+  "n_examples": 5515,
+  "run": "1.5b_long_seed1",
+  "seed": 1,
+  "steps": 690,
+  "student": "Qwen/Qwen2.5-1.5B-Instruct",
+  "train_loss": 0.4046801888424417
+}

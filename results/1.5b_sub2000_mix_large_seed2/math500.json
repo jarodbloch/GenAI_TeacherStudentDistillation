@@ -1,0 +1,87 @@
+{
+  "acc": 0.478,
+  "boxed_rate": 0.876,
+  "comparability_warnings": [],
+  "complete": true,
+  "generation_sessions": [
+    {
+      "chat_template_hash": "cd8e9439f0570856",
+      "git_dirty": false,
+      "git_sha": "",
+      "gpu": "1x NVIDIA L40S",
+      "grader_version": "1.2",
+      "gsm_primary": "last_number",
+      "host": "aws-instance",
+      "model": "outputs/ckpts/1.5b_sub2000_mix_large_seed2",
+      "n_new_problems": 500,
+      "prompt_hash": "d2089f07200bdf1a",
+      "sampling": {
+        "max_tokens": 16384,
+        "n": 1,
+        "seed": null,
+        "stop": [
+          "Problem:"
+        ],
+        "temperature": 0.0,
+        "top_k": 0,
+        "top_p": 1.0
+      },
+      "slurm_job": "",
+      "thinking": false,
+      "time": "2026-12-07T10:29:00",
+      "user": "anon",
+      "versions": {
+        "math-verify": "0.9.0",
+        "sympy": "1.14.0",
+        "torch": "2.14.0+cu132",
+        "transformers": "5.22.2",
+        "trl": "1.19.0",
+        "vllm": "0.34.0"
+      }
+    }
+  ],
+  "graded_with": {
+    "git_dirty": false,
+    "git_sha": "",
+    "gpu": "1x NVIDIA L40S",
+    "grader_version": "1.2",
+    "gsm_primary": "last_number",
+    "host": "aws-instance",
+    "prompt_hash": "d2089f07200bdf1a",
+    "slurm_job": "",
+    "time": "2026-12-07T10:36:31",
+    "user": "anon",
+    "versions": {
+      "math-verify": "0.9.0",
+      "sympy": "1.14.0",
+      "torch": "2.14.0+cu132",
+      "transformers": "5.22.2",
+      "trl": "1.19.0",
+      "vllm": "0.34.0"
+    }
+  },
+  "max_tokens": 16384,
+  "mean_tokens": 2508.1,
+  "mean_tokens_correct": 370.7,
+  "median_tokens": 460.5,
+  "method_counts": {
+    "string": 8,
+    "symbolic": 231
+  },
+  "model": "outputs/ckpts/1.5b_sub2000_mix_large_seed2",
+  "n": 500,
+  "name": "1.5b_sub2000_mix_large_seed2",
+  "outcome_counts": {
+    "correct": 239,
+    "incorrect": 199,
+    "no_answer": 62
+  },
+  "reason_counts": {
+    "match": 239,
+    "mismatch": 199,
+    "truncated": 62
+  },
+  "regrade_flipped": null,
+  "set": "math500",
+  "trunc_rate": 0.124
+}

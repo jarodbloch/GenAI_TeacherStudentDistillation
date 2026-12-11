@@ -1,0 +1,98 @@
+{
+  "by_source": {
+    "long": {
+      "math_train": 5517
+    },
+    "short": {
+      "math_train": 5517
+    },
+    "small": {
+      "math_train": 5517
+    }
+  },
+  "conditions": {
+    "long": {
+      "correct": 11867,
+      "final_examples": 5517,
+      "max_tokens": 8189,
+      "mean_tokens": 3227.2,
+      "median_tokens": 2681,
+      "problems_attempted": 7226,
+      "problems_with_usable_trace": 6132,
+      "samples": 14452,
+      "teacher_sample_acc": 0.8211,
+      "too_long": 71,
+      "trunc_rate": 0.165,
+      "truncated": 2384,
+      "unclosed_think": 0
+    },
+    "short": {
+      "correct": 24168,
+      "final_examples": 5517,
+      "max_tokens": 5761,
+      "mean_tokens": 613.1,
+      "median_tokens": 497,
+      "problems_attempted": 7226,
+      "problems_with_usable_trace": 6615,
+      "samples": 28904,
+      "teacher_sample_acc": 0.8361,
+      "too_long": 0,
+      "trunc_rate": 0.0148,
+      "truncated": 428,
+      "unclosed_think": 0
+    },
+    "small": {
+      "correct": 20223,
+      "final_examples": 5517,
+      "max_tokens": 7305,
+      "mean_tokens": 588.0,
+      "median_tokens": 462,
+      "problems_attempted": 7226,
+      "problems_with_usable_trace": 5965,
+      "samples": 28904,
+      "teacher_sample_acc": 0.6997,
+      "too_long": 0,
+      "trunc_rate": 0.007,
+      "truncated": 202,
+      "unclosed_think": 0
+    }
+  },
+  "filtered_with": {
+    "stored_grader_versions": {
+      "1.2": 72260
+    }
+  },
+  "intersection_problems": 5517,
+  "mix": {},
+  "regrade_check": {
+    "long": {
+      "applied": false,
+      "flips_usable": 0,
+      "rows": 14452,
+      "stale_grader_version": 0,
+      "to_correct": 0,
+      "to_incorrect": 0
+    },
+    "short": {
+      "applied": false,
+      "flips_usable": 0,
+      "rows": 28904,
+      "stale_grader_version": 0,
+      "to_correct": 0,
+      "to_incorrect": 0
+    },
+    "small": {
+      "applied": false,
+      "flips_usable": 0,
+      "rows": 28904,
+      "stale_grader_version": 0,
+      "to_correct": 0,
+      "to_incorrect": 0
+    }
+  },
+  "sha256": {
+    "long": "5c62a7584bb9b201b9daf9abc123ff99a8e1fc12b2bcb2ec368abc6d8421f59e",
+    "short": "cd93725de3fa170020ba473f7af3accdc4defc8497a7bcefc4eb9e9c7afc639f",
+    "small": "348ed95bd70022a1ad4d7102428ffd184511c560bcc1bfcade3acd7ba1d70123"
+  }
+}

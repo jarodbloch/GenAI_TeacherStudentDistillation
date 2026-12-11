@@ -1,0 +1,12 @@
+# GPU pipeline (generation, SFT, eval). Install on the cluster inside your venv:
+#   pip install -r requirements.txt -r requirements-gpu.txt
+# vLLM pulls a matching torch. Qwen3 needs vllm>=0.8.5. On Delta AI (GH200, aarch64)
+# test `pip install vllm` first; if it fails, use an x86 A100/A40 partition instead.
+vllm>=0.10
+transformers>=4.56
+trl>=0.21
+peft
+accelerate
+pyyaml
+matplotlib
+liger-kernel  # sft.use_liger (configs/local.yaml): small-GPU runs

@@ -1,0 +1,86 @@
+{
+  "acc": 0.075,
+  "boxed_rate": 0.775,
+  "comparability_warnings": [],
+  "complete": true,
+  "generation_sessions": [
+    {
+      "chat_template_hash": "cd8e9439f0570856",
+      "git_dirty": true,
+      "git_sha": "5ac27f7d6cb3496908a7c707a27aa93b9437a527",
+      "gpu": "1x NVIDIA L4",
+      "grader_version": "1.2",
+      "gsm_primary": "last_number",
+      "host": "aws-instance",
+      "model": "$DISTILL_ROOT/distill_out/ckpts/0.5b_short_seed0",
+      "n_new_problems": 40,
+      "prompt_hash": "d2089f07200bdf1a",
+      "sampling": {
+        "max_tokens": 8192,
+        "n": 1,
+        "seed": null,
+        "stop": [
+          "Problem:"
+        ],
+        "temperature": 0.0,
+        "top_k": 0,
+        "top_p": 1.0
+      },
+      "slurm_job": "",
+      "thinking": false,
+      "time": "2026-12-03T12:39:33",
+      "user": "anon",
+      "versions": {
+        "math-verify": "0.9.0",
+        "sympy": "1.14.0",
+        "torch": "2.14.0",
+        "transformers": "5.22.2",
+        "trl": "1.19.0",
+        "vllm": "0.34.0"
+      }
+    }
+  ],
+  "graded_with": {
+    "git_dirty": true,
+    "git_sha": "5ac27f7d6cb3496908a7c707a27aa93b9437a527",
+    "gpu": "1x NVIDIA L4",
+    "grader_version": "1.2",
+    "gsm_primary": "last_number",
+    "host": "aws-instance",
+    "prompt_hash": "d2089f07200bdf1a",
+    "slurm_job": "",
+    "time": "2026-12-03T12:40:38",
+    "user": "anon",
+    "versions": {
+      "math-verify": "0.9.0",
+      "sympy": "1.14.0",
+      "torch": "2.14.0",
+      "transformers": "5.22.2",
+      "trl": "1.19.0",
+      "vllm": "0.34.0"
+    }
+  },
+  "max_tokens": 8192,
+  "mean_tokens": 2796.7,
+  "mean_tokens_correct": 750.7,
+  "median_tokens": 900.0,
+  "method_counts": {
+    "symbolic": 3
+  },
+  "model": "$DISTILL_ROOT/distill_out/ckpts/0.5b_short_seed0",
+  "n": 40,
+  "name": "0.5b_short_seed0",
+  "outcome_counts": {
+    "correct": 3,
+    "incorrect": 26,
+    "no_answer": 11
+  },
+  "reason_counts": {
+    "match": 3,
+    "mismatch": 26,
+    "truncated": 11
+  },
+  "regrade_flipped": null,
+  "set": "amc23",
+  "trunc_rate": 0.275
+}

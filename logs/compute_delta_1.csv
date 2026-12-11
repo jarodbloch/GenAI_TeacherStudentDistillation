@@ -1,0 +1,51 @@
+job,status,gpu,host,slurm_job,start,hours,notes
+gen_small_shard0of1,ok,1x NVIDIA GH200 120GB,delta-node,3643899,2026-11-20T14:07:29,0.461,Qwen/Qwen3-1.7B
+gen_long_shard1of3,ok,1x NVIDIA GH200 120GB,delta-node,3643894,2026-11-20T14:06:54,1.145,Qwen/Qwen3-8B
+train_0.5b_short_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3645027,2026-11-21T23:53:59,0.596,Qwen/Qwen2.5-0.5B-Instruct n=5515
+train_0.5b_long_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3645025,2026-11-21T23:52:01,0.737,Qwen/Qwen2.5-0.5B-Instruct n=5515
+train_0.5b_small_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3645029,2026-11-22T07:07:50,0.596,Qwen/Qwen2.5-0.5B-Instruct n=5515
+train_1.5b_short_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3645033,2026-11-22T08:16:55,0.662,Qwen/Qwen2.5-1.5B-Instruct n=5515
+train_1.5b_small_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3645035,2026-11-22T08:21:41,0.657,Qwen/Qwen2.5-1.5B-Instruct n=5515
+train_1.5b_long_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3645031,2026-11-22T11:36:07,0.846,Qwen/Qwen2.5-1.5B-Instruct n=5515
+eval_0.5b_short_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3645028,2026-11-22T18:42:00,0.068,"math500,gsm8k_test"
+eval_0.5b_long_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3645026,2026-11-22T19:09:01,0.12,"math500,gsm8k_test"
+eval_0.5b_small_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3645030,2026-11-23T01:30:58,0.051,"math500,gsm8k_test"
+eval_1.5b_small_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3645036,2026-11-23T01:32:58,0.058,"math500,gsm8k_test"
+eval_1.5b_short_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3645034,2026-11-23T01:32:58,0.059,"math500,gsm8k_test"
+eval_1.5b_long_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3645032,2026-11-23T01:50:58,0.161,"math500,gsm8k_test"
+gen_long_shard0of1_smoke,ok,1x NVIDIA GH200 120GB,delta-node,3702880,2026-12-01T19:26:04,0.043,Qwen/Qwen3-8B
+eval_0.5b_zeroshot_limit20,ok,1x NVIDIA GH200 120GB,delta-node,3702881,2026-12-01T19:25:03,0.074,"math500,gsm8k_test,gsm_symbolic_main,gsm_symbolic_p1,gsm_symbolic_p2,amc23,aime22_24,olympiadbench,aime25,aime26"
+gen_long_shard0of6,ok,1x NVIDIA GH200 120GB,delta-node,3702950,2026-12-02T18:43:33,1.117,Qwen/Qwen3-8B
+gen_long_shard1of6,ok,1x NVIDIA GH200 120GB,delta-node,3702951,2026-12-02T18:43:59,1.12,Qwen/Qwen3-8B
+gen_long_shard2of6,ok,1x NVIDIA GH200 120GB,delta-node,3702952,2026-12-02T18:47:30,1.079,Qwen/Qwen3-8B
+gen_long_shard3of6,ok,1x NVIDIA GH200 120GB,delta-node,3702953,2026-12-02T23:43:35,1.114,Qwen/Qwen3-8B
+gen_long_shard4of6,ok,1x NVIDIA GH200 120GB,delta-node,3702954,2026-12-02T23:48:33,1.109,Qwen/Qwen3-8B
+gen_short_shard0of2,ok,1x NVIDIA GH200 120GB,delta-node,3702956,2026-12-03T04:23:58,0.922,Qwen/Qwen3-8B
+gen_long_shard5of6,ok,1x NVIDIA GH200 120GB,delta-node,3702955,2026-12-03T04:23:26,1.052,Qwen/Qwen3-8B
+gen_short_shard1of2,ok,1x NVIDIA GH200 120GB,delta-node,3702957,2026-12-03T04:33:29,1.028,Qwen/Qwen3-8B
+eval_0.5b_zeroshot,ok,1x NVIDIA GH200 120GB,delta-node,3702959,2026-12-03T08:53:42,0.23,"math500,gsm8k_test,gsm_symbolic_main,gsm_symbolic_p1,gsm_symbolic_p2,amc23,aime22_24,olympiadbench,aime25,aime26"
+gen_small_shard0of1,ok,1x NVIDIA GH200 120GB,delta-node,3702958,2026-12-03T08:51:28,0.876,Qwen/Qwen3-1.7B
+eval_1.5b_zeroshot,ok,1x NVIDIA GH200 120GB,delta-node,3702960,2026-12-03T10:48:42,0.31,"math500,gsm8k_test,gsm_symbolic_main,gsm_symbolic_p1,gsm_symbolic_p2,amc23,aime22_24,olympiadbench,aime25,aime26"
+eval_ref_0.5b_short,ok,1x NVIDIA GH200 120GB,delta-node,3702962,2026-12-03T11:02:40,0.215,"math500,gsm8k_test,gsm_symbolic_main,gsm_symbolic_p1,gsm_symbolic_p2,amc23,aime22_24,olympiadbench,aime25,aime26"
+eval_ref_0.5b_long,ok,1x NVIDIA GH200 120GB,delta-node,3702961,2026-12-03T10:59:40,1.321,"math500,gsm8k_test,gsm_symbolic_main,gsm_symbolic_p1,gsm_symbolic_p2,amc23,aime22_24,olympiadbench,aime25,aime26"
+train_1.5b_sub2000_long_seed0,ok,1x NVIDIA GH200 120GB,delta-node,3721450,2026-12-03T22:45:33,0.327,Qwen/Qwen2.5-1.5B-Instruct n=2000
+train_1.5b_sub2000_short_seed0,ok,1x NVIDIA GH200 120GB,delta-node,3721450,2026-12-03T23:07:15,0.269,Qwen/Qwen2.5-1.5B-Instruct n=2000
+eval_1.5b_sub2000_short_seed0,ok,1x NVIDIA GH200 120GB,delta-node,3721450,2026-12-03T23:23:49,0.142,"math500,gsm8k_test"
+train_1.5b_sub2000_small_seed0,ok,1x NVIDIA GH200 120GB,delta-node,3722638,2026-12-04T01:07:03,0.275,Qwen/Qwen2.5-1.5B-Instruct n=2000
+eval_1.5b_sub2000_small_seed0,ok,1x NVIDIA GH200 120GB,delta-node,3722638,2026-12-04T01:23:47,0.15,"math500,gsm8k_test"
+eval_1.5b_sub2000_long_seed0,ok,1x NVIDIA GH200 120GB,delta-node,3722638,2026-12-04T01:05:47,0.634,"math500,gsm8k_test"
+train_1.5b_sub2000_mix_long_seed0,ok,1x NVIDIA GH200 120GB,delta-node,3722638,2026-12-04T01:34:24,0.29,Qwen/Qwen2.5-1.5B-Instruct n=2000
+eval_1.5b_sub2000_mix_long_seed0,failed:RuntimeError,1x NVIDIA GH200 120GB,delta-node,3731087,2026-12-05T15:14:59,0.033,"math500,gsm8k_test"
+train_1.5b_sub2000_mix_large_seed0,ok,1x NVIDIA GH200 120GB,delta-node,3731087,2026-12-05T15:16:32,0.263,Qwen/Qwen2.5-1.5B-Instruct n=2000
+train_1.5b_sub2000_short_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3731087,2026-12-05T15:18:30,0.247,Qwen/Qwen2.5-1.5B-Instruct n=2000
+eval_1.5b_sub2000_mix_large_seed0,ok,1x NVIDIA GH200 120GB,delta-node,3731087,2026-12-05T15:32:58,0.131,"math500,gsm8k_test"
+eval_1.5b_sub2000_short_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3731087,2026-12-05T15:33:57,0.123,"math500,gsm8k_test"
+train_1.5b_sub2000_small_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3731087,2026-12-05T15:41:40,0.264,Qwen/Qwen2.5-1.5B-Instruct n=2000
+train_1.5b_sub2000_long_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3731087,2026-12-05T15:42:08,0.341,Qwen/Qwen2.5-1.5B-Instruct n=2000
+eval_1.5b_sub2000_mix_long_seed0,ok,1x NVIDIA GH200 120GB,delta-node,3731422,2026-12-05T17:19:55,0.166,"math500,gsm8k_test"
+eval_1.5b_sub2000_small_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3731422,2026-12-05T17:20:54,0.206,"math500,gsm8k_test"
+train_1.5b_sub2000_mix_long_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3731422,2026-12-05T17:34:39,0.318,Qwen/Qwen2.5-1.5B-Instruct n=2000
+eval_1.5b_sub2000_mix_long_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3731422,2026-12-05T17:53:56,0.188,"math500,gsm8k_test"
+train_1.5b_sub2000_mix_large_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3732183,2026-12-05T20:19:28,0.281,Qwen/Qwen2.5-1.5B-Instruct n=2000
+eval_1.5b_sub2000_mix_large_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3732183,2026-12-05T20:36:53,0.172,"math500,gsm8k_test"
+eval_1.5b_sub2000_long_seed1,ok,1x NVIDIA GH200 120GB,delta-node,3732183,2026-12-05T20:17:54,0.594,"math500,gsm8k_test"

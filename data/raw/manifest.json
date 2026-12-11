@@ -1,0 +1,408 @@
+{
+  "files": {
+    "aime22_24/default/train.jsonl": {
+      "columns": [
+        "id",
+        "problem",
+        "solution",
+        "answer",
+        "url"
+      ],
+      "config": null,
+      "dataset": "aime22_24",
+      "repo": "AI-MO/aimo-validation-aime",
+      "revision": "13f9e12f613e720c2a2b2f345dd04b998a29494d",
+      "rows": 90,
+      "sha256": "287a80425e5ddacae2fe526c991c35e4d7eaf514389f832861116fd6e12eb533",
+      "split": "train"
+    },
+    "aime25/default/test.jsonl": {
+      "columns": [
+        "problem",
+        "answer",
+        "id"
+      ],
+      "config": null,
+      "dataset": "aime25",
+      "repo": "math-ai/aime25",
+      "revision": "563bb8404243c5f09de6ec262f2db674fe5bce9b",
+      "rows": 30,
+      "sha256": "80ab018e2b800e20f763566d197b5f07fe11a01e8bb9dcde1266014693ece3b1",
+      "split": "test"
+    },
+    "aime26/default/test.jsonl": {
+      "columns": [
+        "problem",
+        "answer",
+        "id"
+      ],
+      "config": null,
+      "dataset": "aime26",
+      "repo": "math-ai/aime26",
+      "revision": "79037aebdb6580008fb960d17cb21fd3099083e3",
+      "rows": 30,
+      "sha256": "080eb0069fdd478ff6b92ac99790f0e1d541529e054fe6d229dd6d36a6022324",
+      "split": "test"
+    },
+    "amc23/default/test.jsonl": {
+      "columns": [
+        "id",
+        "question",
+        "answer",
+        "url"
+      ],
+      "config": null,
+      "dataset": "amc23",
+      "repo": "math-ai/amc23",
+      "revision": "80815d37005feb82cd7f8fbc6901d5d3eff43057",
+      "rows": 40,
+      "sha256": "329fd72b3fb5be16d274b2b3e61f6c827f13015d48f2a77540aeaad9a2533729",
+      "split": "test"
+    },
+    "gsm8k/main/test.jsonl": {
+      "columns": [
+        "question",
+        "answer"
+      ],
+      "config": "main",
+      "dataset": "gsm8k",
+      "repo": "openai/gsm8k",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "rows": 1319,
+      "sha256": "51b901a6559b123df91167acbe3ed6d6d5d404ee6fa0773a4da19fd9d44c767a",
+      "split": "test"
+    },
+    "gsm8k/main/train.jsonl": {
+      "columns": [
+        "question",
+        "answer"
+      ],
+      "config": "main",
+      "dataset": "gsm8k",
+      "repo": "openai/gsm8k",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "rows": 7473,
+      "sha256": "9556bf9d7dba73d7fcaaeff6ca814c71684db1d8e8d485d83ec62f1c428b888d",
+      "split": "train"
+    },
+    "gsm_symbolic/main/test.jsonl": {
+      "columns": [
+        "id",
+        "instance",
+        "question",
+        "answer",
+        "original_id",
+        "original_question",
+        "original_answer",
+        "canary"
+      ],
+      "config": "main",
+      "dataset": "gsm_symbolic",
+      "repo": "apple/GSM-Symbolic",
+      "revision": "93b5b3758d9d9841ffe81d6cd2ae2b030685b078",
+      "rows": 5000,
+      "sha256": "36b56cc7177567b2a2f4a44976e12f6c952385f46c9587bea861685c3197cd30",
+      "split": "test"
+    },
+    "gsm_symbolic/p1/test.jsonl": {
+      "columns": [
+        "id",
+        "instance",
+        "question",
+        "answer",
+        "original_id",
+        "original_question",
+        "original_answer",
+        "canary"
+      ],
+      "config": "p1",
+      "dataset": "gsm_symbolic",
+      "repo": "apple/GSM-Symbolic",
+      "revision": "93b5b3758d9d9841ffe81d6cd2ae2b030685b078",
+      "rows": 5000,
+      "sha256": "72d15bb41201063355c12018649a96df8ed417144ca7cd9707105f2f7248b632",
+      "split": "test"
+    },
+    "gsm_symbolic/p2/test.jsonl": {
+      "columns": [
+        "id",
+        "instance",
+        "question",
+        "answer",
+        "original_id",
+        "original_question",
+        "original_answer",
+        "canary"
+      ],
+      "config": "p2",
+      "dataset": "gsm_symbolic",
+      "repo": "apple/GSM-Symbolic",
+      "revision": "93b5b3758d9d9841ffe81d6cd2ae2b030685b078",
+      "rows": 2500,
+      "sha256": "a782cf6077b5827b69a7d764e38b7127255d45b96aacec52128fd924359149b8",
+      "split": "test"
+    },
+    "math/algebra/test.jsonl": {
+      "columns": [
+        "problem",
+        "level",
+        "type",
+        "solution"
+      ],
+      "config": "algebra",
+      "dataset": "math",
+      "repo": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "rows": 1187,
+      "sha256": "5bb5a24385b7c8519578285d1eea14c08eaf3ba8f61dfd1c8cf70838691efbe6",
+      "split": "test"
+    },
+    "math/algebra/train.jsonl": {
+      "columns": [
+        "problem",
+        "level",
+        "type",
+        "solution"
+      ],
+      "config": "algebra",
+      "dataset": "math",
+      "repo": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "rows": 1744,
+      "sha256": "5e6cd490455f15f19931646083bcfd6023495a5607265cd9da1ba197142cb455",
+      "split": "train"
+    },
+    "math/counting_and_probability/test.jsonl": {
+      "columns": [
+        "problem",
+        "level",
+        "type",
+        "solution"
+      ],
+      "config": "counting_and_probability",
+      "dataset": "math",
+      "repo": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "rows": 474,
+      "sha256": "7bf63b6fbfe88c16d403d1c9aadaa1feba468405b83e78943d1124bc5439a34f",
+      "split": "test"
+    },
+    "math/counting_and_probability/train.jsonl": {
+      "columns": [
+        "problem",
+        "level",
+        "type",
+        "solution"
+      ],
+      "config": "counting_and_probability",
+      "dataset": "math",
+      "repo": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "rows": 771,
+      "sha256": "4af83f8772483b4b92074009eb7c709f45e3fa9b8193b15c0e6dcb7f0afe762d",
+      "split": "train"
+    },
+    "math/geometry/test.jsonl": {
+      "columns": [
+        "problem",
+        "level",
+        "type",
+        "solution"
+      ],
+      "config": "geometry",
+      "dataset": "math",
+      "repo": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "rows": 479,
+      "sha256": "eb4809fce215cf1f5e6362d098020747787fd527dd77a8ae43ddc5536d4ef858",
+      "split": "test"
+    },
+    "math/geometry/train.jsonl": {
+      "columns": [
+        "problem",
+        "level",
+        "type",
+        "solution"
+      ],
+      "config": "geometry",
+      "dataset": "math",
+      "repo": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "rows": 870,
+      "sha256": "064bedb9a0ac26ae09cecf30ff1c2db3fa0eb73d727b3b16f1e92bc6fe248623",
+      "split": "train"
+    },
+    "math/intermediate_algebra/test.jsonl": {
+      "columns": [
+        "problem",
+        "level",
+        "type",
+        "solution"
+      ],
+      "config": "intermediate_algebra",
+      "dataset": "math",
+      "repo": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "rows": 903,
+      "sha256": "879bd1a4123706cda07a32f9818a38433ede3f945189ceda406a9359ae84a713",
+      "split": "test"
+    },
+    "math/intermediate_algebra/train.jsonl": {
+      "columns": [
+        "problem",
+        "level",
+        "type",
+        "solution"
+      ],
+      "config": "intermediate_algebra",
+      "dataset": "math",
+      "repo": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "rows": 1295,
+      "sha256": "54f966d521e54f4810f32a829edddb774be17b55c6f3477098a3630603b8a88d",
+      "split": "train"
+    },
+    "math/number_theory/test.jsonl": {
+      "columns": [
+        "problem",
+        "level",
+        "type",
+        "solution"
+      ],
+      "config": "number_theory",
+      "dataset": "math",
+      "repo": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "rows": 540,
+      "sha256": "4b2aca3297204e51ea7f71d94617e74ae812d0d42e09b26828b82607be7cce68",
+      "split": "test"
+    },
+    "math/number_theory/train.jsonl": {
+      "columns": [
+        "problem",
+        "level",
+        "type",
+        "solution"
+      ],
+      "config": "number_theory",
+      "dataset": "math",
+      "repo": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "rows": 869,
+      "sha256": "421c7f4eef828b18b548102ba9fb49c3239caef2baa16c8595b6b2dbf7297dbe",
+      "split": "train"
+    },
+    "math/prealgebra/test.jsonl": {
+      "columns": [
+        "problem",
+        "level",
+        "type",
+        "solution"
+      ],
+      "config": "prealgebra",
+      "dataset": "math",
+      "repo": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "rows": 871,
+      "sha256": "2ef6cfee3ce18ceff6ecd477dabb43fba39cdfc324fd0a6b011276984ba2d01e",
+      "split": "test"
+    },
+    "math/prealgebra/train.jsonl": {
+      "columns": [
+        "problem",
+        "level",
+        "type",
+        "solution"
+      ],
+      "config": "prealgebra",
+      "dataset": "math",
+      "repo": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "rows": 1205,
+      "sha256": "50a4ca7be41835adde721e4431d1997f5e47d54b863f86a2e56ba49f33f3b8f8",
+      "split": "train"
+    },
+    "math/precalculus/test.jsonl": {
+      "columns": [
+        "problem",
+        "level",
+        "type",
+        "solution"
+      ],
+      "config": "precalculus",
+      "dataset": "math",
+      "repo": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "rows": 546,
+      "sha256": "9d016feb1b43afcb11a3732d96c3133fc579153e522f04d8e475cc8bae51c39c",
+      "split": "test"
+    },
+    "math/precalculus/train.jsonl": {
+      "columns": [
+        "problem",
+        "level",
+        "type",
+        "solution"
+      ],
+      "config": "precalculus",
+      "dataset": "math",
+      "repo": "EleutherAI/hendrycks_math",
+      "revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+      "rows": 746,
+      "sha256": "09a37fb77716a126ea5acd28f1061598e9ce6253230ab5943f2a3b440d4468bb",
+      "split": "train"
+    },
+    "math500/default/test.jsonl": {
+      "columns": [
+        "problem",
+        "solution",
+        "answer",
+        "subject",
+        "level",
+        "unique_id"
+      ],
+      "config": null,
+      "dataset": "math500",
+      "repo": "HuggingFaceH4/MATH-500",
+      "revision": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
+      "rows": 500,
+      "sha256": "7c8b08d0eb47803ec052265ceb2f1746adc9f18462be067e3129fecef77fd2e2",
+      "split": "test"
+    },
+    "olympiadbench/default/test.jsonl": {
+      "columns": [
+        "id",
+        "question",
+        "solution",
+        "final_answer",
+        "context",
+        "image_1",
+        "image_2",
+        "image_3",
+        "image_4",
+        "image_5",
+        "image_6",
+        "image_7",
+        "image_8",
+        "image_9",
+        "modality",
+        "difficulty",
+        "is_multiple_answer",
+        "unit",
+        "answer_type",
+        "error",
+        "question_type",
+        "subfield",
+        "subject",
+        "language"
+      ],
+      "config": null,
+      "dataset": "olympiadbench",
+      "repo": "Hothan/OlympiadBench",
+      "revision": "91184b52131e7fc9455fef848035173aea8cc01a",
+      "rows": 674,
+      "sha256": "9ec6724540b1205b28930b8c335043f4276b67744dc168c59ea11d3e71a56c1e",
+      "split": "test"
+    }
+  }
+}

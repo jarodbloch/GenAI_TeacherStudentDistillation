@@ -1,0 +1,17 @@
+{
+  "acc": 0.288,
+  "gpu": "1x NVIDIA GH200 120GB",
+  "max_tokens": 8192,
+  "mean_tokens": 1637.6,
+  "method_counts": {
+    "exact": 133,
+    "math_verify": 11,
+    "no_box": 69,
+    "wrong": 287
+  },
+  "model": "$DISTILL_ROOT/distill_out/ckpts/0.5b_short_seed0",
+  "n": 500,
+  "name": "0.5b_short_seed0",
+  "set": "math500",
+  "trunc_rate": 0.14
+}

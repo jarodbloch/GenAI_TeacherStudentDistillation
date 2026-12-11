@@ -1,0 +1,86 @@
+{
+  "acc": 0.05,
+  "boxed_rate": 0.184,
+  "comparability_warnings": [],
+  "complete": true,
+  "generation_sessions": [
+    {
+      "chat_template_hash": "cd8e9439f0570856",
+      "git_dirty": false,
+      "git_sha": "89690cec751cf66ce6d428430f32b7bdffe4d140",
+      "gpu": "1x NVIDIA GeForce RTX 5080 Laptop GPU",
+      "grader_version": "1.2",
+      "gsm_primary": "last_number",
+      "host": "laptop",
+      "model": "outputs/ckpts/0.5b_sub2000_long_seed0",
+      "n_new_problems": 500,
+      "prompt_hash": "d2089f07200bdf1a",
+      "sampling": {
+        "max_tokens": 16384,
+        "n": 1,
+        "seed": null,
+        "stop": [
+          "Problem:"
+        ],
+        "temperature": 0.0,
+        "top_k": 0,
+        "top_p": 1.0
+      },
+      "slurm_job": "",
+      "thinking": false,
+      "time": "2026-12-03T18:16:56",
+      "user": "anon",
+      "versions": {
+        "math-verify": "0.9.0",
+        "sympy": "1.14.0",
+        "torch": "2.14.0",
+        "transformers": "5.20.2",
+        "trl": "1.19.0",
+        "vllm": "0.34.0"
+      }
+    }
+  ],
+  "graded_with": {
+    "git_dirty": false,
+    "git_sha": "89690cec751cf66ce6d428430f32b7bdffe4d140",
+    "gpu": "1x NVIDIA GeForce RTX 5080 Laptop GPU",
+    "grader_version": "1.2",
+    "gsm_primary": "last_number",
+    "host": "laptop",
+    "prompt_hash": "d2089f07200bdf1a",
+    "slurm_job": "",
+    "time": "2026-12-03T20:19:45",
+    "user": "anon",
+    "versions": {
+      "math-verify": "0.9.0",
+      "sympy": "1.14.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2",
+      "trl": "1.19.0",
+      "vllm": "0.34.0"
+    }
+  },
+  "max_tokens": 16384,
+  "mean_tokens": 14789,
+  "mean_tokens_correct": 1350.7,
+  "median_tokens": 16384.0,
+  "method_counts": {
+    "symbolic": 25
+  },
+  "model": "outputs/ckpts/0.5b_sub2000_long_seed0",
+  "n": 500,
+  "name": "0.5b_sub2000_long_seed0",
+  "outcome_counts": {
+    "correct": 25,
+    "incorrect": 29,
+    "no_answer": 446
+  },
+  "reason_counts": {
+    "match": 25,
+    "mismatch": 29,
+    "truncated": 446
+  },
+  "regrade_flipped": null,
+  "set": "math500",
+  "trunc_rate": 0.892
+}

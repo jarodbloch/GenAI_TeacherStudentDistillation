@@ -1,0 +1,15 @@
+{
+  "acc": 0.4041,
+  "boxed_acc": 0.395,
+  "gpu": "1x NVIDIA GH200 120GB",
+  "max_tokens": 8192,
+  "mean_tokens": 2486.7,
+  "method_counts": {
+    "last_number": 1319
+  },
+  "model": "UWNSL/Qwen2.5-0.5B-Instruct_Long_CoT",
+  "n": 1319,
+  "name": "ref_0.5b_long",
+  "set": "gsm8k_test",
+  "trunc_rate": 0.2403
+}

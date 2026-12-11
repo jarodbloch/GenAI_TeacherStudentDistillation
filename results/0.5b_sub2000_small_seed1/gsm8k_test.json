@@ -1,0 +1,108 @@
+{
+  "acc": 0.4496,
+  "acc_boxed": 0.3624,
+  "acc_last_number": 0.4496,
+  "boxed_rate": 0.8052,
+  "comparability_warnings": [],
+  "complete": true,
+  "generation_sessions": [
+    {
+      "chat_template_hash": "cd8e9439f0570856",
+      "git_dirty": true,
+      "git_sha": "2a2018ea544df47df40a392f69221a3c334ca452",
+      "gpu": "1x NVIDIA GeForce RTX 5080 Laptop GPU",
+      "grader_version": "1.2",
+      "gsm_primary": "last_number",
+      "host": "laptop",
+      "model": "outputs/ckpts/0.5b_sub2000_small_seed1",
+      "n_new_problems": 1319,
+      "prompt_hash": "d2089f07200bdf1a",
+      "sampling": {
+        "max_tokens": 16384,
+        "n": 1,
+        "seed": null,
+        "stop": [
+          "Q:"
+        ],
+        "temperature": 0.0,
+        "top_k": 0,
+        "top_p": 1.0
+      },
+      "slurm_job": "",
+      "thinking": false,
+      "time": "2026-12-04T00:58:08",
+      "user": "anon",
+      "versions": {
+        "math-verify": "0.9.0",
+        "sympy": "1.14.0",
+        "torch": "2.14.0",
+        "transformers": "5.20.2",
+        "trl": "1.19.0",
+        "vllm": "0.34.0"
+      }
+    }
+  ],
+  "graded_with": {
+    "git_dirty": true,
+    "git_sha": "2a2018ea544df47df40a392f69221a3c334ca452",
+    "gpu": "1x NVIDIA GeForce RTX 5080 Laptop GPU",
+    "grader_version": "1.2",
+    "gsm_primary": "last_number",
+    "host": "laptop",
+    "prompt_hash": "d2089f07200bdf1a",
+    "slurm_job": "",
+    "time": "2026-12-04T01:00:52",
+    "user": "anon",
+    "versions": {
+      "math-verify": "0.9.0",
+      "sympy": "1.14.0",
+      "torch": "2.14.0",
+      "transformers": "5.20.2",
+      "trl": "1.19.0",
+      "vllm": "0.34.0"
+    }
+  },
+  "matched_to_symbolic": {
+    "gsm_symbolic_main": {
+      "acc": 0.5,
+      "acc_boxed": 0.38,
+      "acc_last_number": 0.5,
+      "n": 100
+    },
+    "gsm_symbolic_p1": {
+      "acc": 0.5,
+      "acc_boxed": 0.38,
+      "acc_last_number": 0.5,
+      "n": 100
+    },
+    "gsm_symbolic_p2": {
+      "acc": 0.46,
+      "acc_boxed": 0.32,
+      "acc_last_number": 0.46,
+      "n": 50
+    }
+  },
+  "max_tokens": 16384,
+  "mean_tokens": 643.1,
+  "mean_tokens_correct": 216.0,
+  "median_tokens": 244,
+  "method_counts": {
+    "numeric": 593
+  },
+  "model": "outputs/ckpts/0.5b_sub2000_small_seed1",
+  "n": 1319,
+  "name": "0.5b_sub2000_small_seed1",
+  "outcome_counts": {
+    "correct": 593,
+    "incorrect": 696,
+    "no_answer": 30
+  },
+  "reason_counts": {
+    "match": 593,
+    "mismatch": 696,
+    "truncated": 30
+  },
+  "regrade_flipped": null,
+  "set": "gsm8k_test",
+  "trunc_rate": 0.0227
+}

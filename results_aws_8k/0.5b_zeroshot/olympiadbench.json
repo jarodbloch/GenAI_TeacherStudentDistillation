@@ -1,0 +1,87 @@
+{
+  "acc": 0.0786,
+  "boxed_rate": 0.8323,
+  "comparability_warnings": [],
+  "complete": true,
+  "generation_sessions": [
+    {
+      "chat_template_hash": "cd8e9439f0570856",
+      "git_dirty": false,
+      "git_sha": "0f8d6972eee4a1ad4e0ae1259ab2cb82111539d0",
+      "gpu": "1x NVIDIA GH200 120GB",
+      "grader_version": "1.2",
+      "gsm_primary": "last_number",
+      "host": "delta-node",
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "n_new_problems": 674,
+      "prompt_hash": "d2089f07200bdf1a",
+      "sampling": {
+        "max_tokens": 16384,
+        "n": 1,
+        "seed": null,
+        "stop": [
+          "Problem:"
+        ],
+        "temperature": 0.0,
+        "top_k": 0,
+        "top_p": 1.0
+      },
+      "slurm_job": "3702959",
+      "thinking": false,
+      "time": "2026-12-03T09:04:53",
+      "user": "anon",
+      "versions": {
+        "math-verify": "0.9.0",
+        "sympy": "1.14.0",
+        "torch": "2.14.0",
+        "transformers": "5.22.2",
+        "trl": "1.18.2",
+        "vllm": "0.34.0"
+      }
+    }
+  ],
+  "graded_with": {
+    "git_dirty": false,
+    "git_sha": "0f8d6972eee4a1ad4e0ae1259ab2cb82111539d0",
+    "gpu": "1x NVIDIA GH200 120GB",
+    "grader_version": "1.2",
+    "gsm_primary": "last_number",
+    "host": "delta-node",
+    "prompt_hash": "d2089f07200bdf1a",
+    "slurm_job": "3702959",
+    "time": "2026-12-03T09:06:38",
+    "user": "anon",
+    "versions": {
+      "math-verify": "0.9.0",
+      "sympy": "1.14.0",
+      "torch": "2.14.0",
+      "transformers": "5.22.2",
+      "trl": "1.18.2",
+      "vllm": "0.34.0"
+    }
+  },
+  "max_tokens": 16384,
+  "mean_tokens": 3020.7,
+  "mean_tokens_correct": 675.6,
+  "median_tokens": 692.0,
+  "method_counts": {
+    "symbolic": 53
+  },
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "n": 674,
+  "name": "0.5b_zeroshot",
+  "outcome_counts": {
+    "correct": 53,
+    "incorrect": 508,
+    "no_answer": 113
+  },
+  "reason_counts": {
+    "match": 53,
+    "mismatch": 508,
+    "no_box": 14,
+    "truncated": 99
+  },
+  "regrade_flipped": null,
+  "set": "olympiadbench",
+  "trunc_rate": 0.1469
+}

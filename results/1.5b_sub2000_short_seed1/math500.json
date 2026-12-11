@@ -1,0 +1,87 @@
+{
+  "acc": 0.472,
+  "boxed_rate": 0.87,
+  "comparability_warnings": [],
+  "complete": true,
+  "generation_sessions": [
+    {
+      "chat_template_hash": "cd8e9439f0570856",
+      "git_dirty": false,
+      "git_sha": "839d2b0540711d836a7428921cd2e76d345c48b7",
+      "gpu": "1x NVIDIA GH200 120GB",
+      "grader_version": "1.2",
+      "gsm_primary": "last_number",
+      "host": "delta-node",
+      "model": "$DISTILL_ROOT/distill_out_full/ckpts/1.5b_sub2000_short_seed1",
+      "n_new_problems": 500,
+      "prompt_hash": "d2089f07200bdf1a",
+      "sampling": {
+        "max_tokens": 16384,
+        "n": 1,
+        "seed": null,
+        "stop": [
+          "Problem:"
+        ],
+        "temperature": 0.0,
+        "top_k": 0,
+        "top_p": 1.0
+      },
+      "slurm_job": "3731087",
+      "thinking": false,
+      "time": "2026-12-05T15:35:13",
+      "user": "anon",
+      "versions": {
+        "math-verify": "0.9.0",
+        "sympy": "1.14.0",
+        "torch": "2.14.0",
+        "transformers": "5.22.2",
+        "trl": "1.18.2",
+        "vllm": "0.34.0"
+      }
+    }
+  ],
+  "graded_with": {
+    "git_dirty": false,
+    "git_sha": "839d2b0540711d836a7428921cd2e76d345c48b7",
+    "gpu": "1x NVIDIA GH200 120GB",
+    "grader_version": "1.2",
+    "gsm_primary": "last_number",
+    "host": "delta-node",
+    "prompt_hash": "d2089f07200bdf1a",
+    "slurm_job": "3731087",
+    "time": "2026-12-05T15:40:11",
+    "user": "anon",
+    "versions": {
+      "math-verify": "0.9.0",
+      "sympy": "1.14.0",
+      "torch": "2.14.0",
+      "transformers": "5.22.2",
+      "trl": "1.18.2",
+      "vllm": "0.34.0"
+    }
+  },
+  "max_tokens": 16384,
+  "mean_tokens": 2763.9,
+  "mean_tokens_correct": 507.6,
+  "median_tokens": 528.5,
+  "method_counts": {
+    "string": 9,
+    "symbolic": 227
+  },
+  "model": "$DISTILL_ROOT/distill_out_full/ckpts/1.5b_sub2000_short_seed1",
+  "n": 500,
+  "name": "1.5b_sub2000_short_seed1",
+  "outcome_counts": {
+    "correct": 236,
+    "incorrect": 198,
+    "no_answer": 66
+  },
+  "reason_counts": {
+    "match": 236,
+    "mismatch": 198,
+    "truncated": 66
+  },
+  "regrade_flipped": null,
+  "set": "math500",
+  "trunc_rate": 0.132
+}
